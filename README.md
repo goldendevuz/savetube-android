@@ -32,6 +32,16 @@ SaveTube installs next to the original Flow app and does not replace it. Every b
 
 Builds come from [GitHub Actions](https://github.com/goldendevuz/savetube-android/actions/workflows/android-apk.yml) (Run workflow, then download the artifact).
 
+### Install on Google TV or Android TV
+
+1. Pick the APK: `arm64-v8a` for most TVs, `armeabi-v7a` for older ones, or `universal` if you are not sure.
+2. Get it onto the TV. Either install the **Downloader** app from the TV store and enter the release link, or copy the APK to a USB drive and open it with a file manager app on the TV.
+3. When the TV asks, allow installs from unknown apps: *Settings > Apps > Special app access > Install unknown apps*, then enable Downloader or your file manager.
+4. Open the APK, choose **Install**, then **Open**.
+5. If it will not install, try the `universal` APK. To update, install the newer APK over the old one.
+
+Before installing, compare the checksum in the release's `.sha256` file with your download. Menu names differ between TV brands. Remote-control navigation has not been checked on a TV for this guide.
+
 ## Build it yourself
 
 ```sh
